@@ -16,3 +16,6 @@ pydicom>=2.4
 Pillow>=10
 ipykernel
 Jinja2
+# ACDC image reconstruction benchmark
+SimpleITK==2.4.1
+monai==1.4.0

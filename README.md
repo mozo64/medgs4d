@@ -343,3 +343,9 @@ python3 slices_to_ply.py \
 
 <p><em>Example reconstruction results from MedGS.</em></p>
 </div>
+### ACDC MRI reconstruction pilot
+
+For the ED/ES baseline on full and cardiac-ROI MRI intensities, use
+`notebooks/10_MedGS4D_ACDC_benchmark.ipynb` (start with `SMOKE_TEST=True`).
+See [the ACDC benchmark protocol](docs/acdc_benchmark.md) for data paths,
+preprocessing, dependencies and metric definitions. Existing CT benchmarks are unchanged.

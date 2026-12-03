@@ -46,7 +46,7 @@ def ncc3d(original, generated, window_size=9):
     return (cross.square() / (var_original * var_generated + 1e-05)).mean()
 @torch.no_grad()
 def evaluate_volume(gt, prediction, device="cpu"):
-    assert gt.shape == prediction.shape == (128, 128, 128)
+    assert gt.ndim == 3 and gt.shape == prediction.shape
     assert np.isfinite(gt).all() and np.isfinite(prediction).all()
     a = torch.as_tensor(np.ascontiguousarray(gt), dtype=torch.float32, device=device)[None, None]
     b = torch.as_tensor(np.ascontiguousarray(prediction), dtype=torch.float32, device=device)[None, None]
